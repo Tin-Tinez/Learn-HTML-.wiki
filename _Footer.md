@@ -3,5 +3,5 @@ Join live code session at: https://prod.liveshare.vsengsaas.visualstudio.com/joi
 # Contact Us
 Email to: tnyamadzuda@gmail.com
           livecoder6@gmail.com
-Github  : @Tin-Tinez
-          @livecoder6
+Github  : #Tin-Tinez
+          #livecoder6
